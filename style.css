@@ -1,0 +1,49 @@
+    /* =====================================================================
+       STYLE.CSS — TOPIK CENTR KOREAN ATMOSPHERE & GLASSMORPHISM STYLES
+       ===================================================================== */
+    :root {
+      --korea-navy: #0B192C;
+      --korea-blue: #1E3E62;
+      --korea-gold: #D4AF37;
+      --korea-gray: #F4F6F9;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+    }
+
+    body {
+      background-color: #ffffff;
+      color: #0f172a;
+      overflow-x: hidden;
+    }
+
+    .glass-header {
+      background: rgba(255, 255, 255, 0.88);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+    }
+
+    .glass-dark-card {
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(212, 175, 55, 0.3);
+    }
+
+    .fade-in {
+      animation: fadeInUp 0.35s ease-out forwards;
+    }
+
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(12px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+  
